@@ -1,0 +1,7 @@
+com\trivia\server\QuestionGenerator.class
+com\trivia\client\TriviaClient.class
+com\trivia\client\GameUI.class
+com\trivia\server\ClientHandler.class
+com\trivia\server\TriviaServer.class
+com\trivia\server\Question.class
+com\trivia\server\GameRoom.class
